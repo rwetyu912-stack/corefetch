@@ -1,0 +1,4 @@
+corefetch
+corefetch-*.pkg.tar.zst
+pkg/
+src/
